@@ -1,0 +1,19 @@
+{
+   "workbench.tree.indent": 16,
+   "workbench.list.horizontalScrolling": true,
+   "workbench.list.smoothScrolling": true,
+   "explorer.compactFolders": false,
+   "editor.formatOnType": true,
+   "editor.formatOnSave": true,
+   "editor.formatOnPaste": true,
+   "editor.foldingImportsByDefault": true,
+   "prettier.printWidth": 120,
+   "javascript.validate.enable": false,
+   "[typescriptreact]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode"
+   },
+   "[javascriptreact]": {
+      "editor.formatOnSave": true,
+      "editor.defaultFormatter": "esbenp.prettier-vscode"
+   },
+}
